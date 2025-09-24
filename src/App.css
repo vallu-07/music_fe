@@ -1,0 +1,31 @@
+/* src/App.css */
+
+/* Define global CSS variables for colors here */
+:root {
+  --primary-color: #d692d8;
+  --secondary-color: #95c8db;
+  --background-color: #f0f2f5;
+  --text-color: #333;
+}
+
+/* Apply the styles to the body and other elements */
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'Lato', sans-serif;
+}
+
+/* Define a custom class for the Songs page buttons */
+.btn-lavender {
+  background-color: transparent;
+  border-color: #E6E6FA; /* A light lavender border */
+  color: #8A2BE2; /* A dark lavender text color */
+}
+
+/* Add hover and focus styles for a better user experience */
+.btn-lavender:hover,
+.btn-lavender:focus {
+  background-color: #E6E6FA; /* Light lavender fill on hover */
+  color: #333; /* Dark text on hover */
+  border-color: #E6E6FA;
+}
